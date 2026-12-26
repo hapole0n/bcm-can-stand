@@ -6,8 +6,8 @@ Photos with the dates from their file names. Each one is a commit with the same 
 |---|---|---|
 | 28.10.2025, 20:19 | <img src="2025-10-28_20-19_parts-laid-out.webp" width="240"> | Power supplies, breakers, Raspberry Pi, screen and module on the board, to find their places |
 | 28.10.2025, 20:19 | <img src="2025-10-28_20-19_parts-from-above.webp" width="240"> | The same from above. The screen already shows a desktop |
-| 28.10.2025, 20:43 | <img src="2025-10-28_20-43_first-evening.webp" width="240"> | The first parts are screwed on. I am on the left |
-| 30.10.2025, 19:03 | <img src="2025-10-30_19-03_supply-leads.webp" width="240"> | Supply wires with lever connectors. On the phone the pin table of the connector |
+| 28.10.2025, 20:43 | <img src="2025-10-28_20-43_first-evening.webp" width="240"> | The first parts are screwed on. I am on the left, the person on the right helped to hold the board |
+| 30.10.2025, 19:03 | <img src="2025-10-30_19-03_supply-leads.webp" width="240"> | Supply wires with lever connectors. On the phone a page of a service manual, blurred for this repository in December 2026 |
 | 24.11.2025, 20:36 | <img src="2025-11-24_20-36_wiring-from-the-side.webp" width="240"> | Lamps and module are connected at the back |
 | 24.11.2025, 23:03 | <img src="2025-11-24_23-03_back-of-the-board.webp" width="240"> | Rocker switches, push buttons and the two bus pairs from behind |
 | 25.11.2025, 01:29 | <img src="2025-11-25_01-29_lamps-lit.webp" width="240"> | The module lights the lamps, both buses are on the oscilloscope |
