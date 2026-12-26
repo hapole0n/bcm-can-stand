@@ -85,7 +85,7 @@ def save_gif(shots, path, ms, k=2, lossy=0):
     ims[0].save(path, save_all=True, append_images=ims[1:], duration=ms, loop=0, optimize=False, disposal=1)
     before = path.stat().st_size
     from shutil import which
-    exe = which("gifsicle")
+    exe = which("gifsicle") or next((str(p) for p in Path(__file__).resolve().parents[1].glob("narzedzia/bin/gifsicle_arm64")), None)
     if exe:
         args = [exe, "-O3", "--no-warnings", "-b", str(path)] + ([f"--lossy={lossy}"] if lossy else [])
         subprocess.run(args, check=False)

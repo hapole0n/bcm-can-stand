@@ -11,12 +11,14 @@ sys.path.insert(0, str(ROOT / "tools" / "style"))
 import film  # noqa: E402
 import numpy as np  # noqa: E402
 import okna as o  # noqa: E402
+import ostre  # noqa: E402
 from okna import Box, Screen  # noqa: E402
 from PIL import Image  # noqa: E402
 
 ASSETS = ROOT / "docs" / "assets"
 DIARY = ROOT / "docs" / "diary"
 PHOTOS = ROOT / "docs" / "photos"
+FOOTAGE = ROOT / "footage"  # the films of the release, they are not in the repository
 
 FIELD_COLOURS = {
     "SOF": (128, 128, 128),
@@ -38,10 +40,14 @@ def field_kind(name: str) -> str:
     return name if name in ("SOF", "DLC", "CRC", "ACK") else "flags"
 
 
-def dithered(picture: Image.Image, w: int, h: int, colours: int = 24, strength: float = 22) -> Image.Image:
-    """A picture resized to w x h and reduced to a few colours."""
-    small = picture.convert("RGB").resize((w, h), Image.Resampling.LANCZOS)
-    return film.dither_all(np.asarray(small)[None], colours, strength)[0]
+def clip(name: str, w: int, h: int, start: float = 0, seconds: float = 60, fps: int = 10, **crop) -> list[Image.Image]:
+    """Frames of a film of the release, cut for a box of w x h units."""
+    return ostre.klip(FOOTAGE / name, start, seconds, fps, w, h, ostrosc=crop.pop("sharpen", 0.25), **crop)
+
+
+def sharp(path: Path, w: int, h: int, cx: float = 0.5, cy: float = 0.5, zoom: float = 1.0) -> Image.Image:
+    """A photo cut for a box of w x h units."""
+    return ostre.kadr(Image.open(path), w, h, cx, cy, zoom)
 
 
 def photo(path: Path, box: tuple[int, int, int, int] | None = None) -> Image.Image:
@@ -56,5 +62,5 @@ def marker(s: Screen, x: int, y: int, colour, r: int = 3) -> None:
     s.d.rectangle([x - r + 1, y - r + 1, x + r - 1, y + r - 1], outline=colour)
 
 
-__all__ = ["ASSETS", "DIARY", "FIELD_COLOURS", "PHOTOS", "ROOT", "Box", "Image", "Screen", "dithered", "field_kind"]
-__all__ += ["film", "marker", "np", "o", "photo"]
+__all__ = ["ASSETS", "DIARY", "FIELD_COLOURS", "FOOTAGE", "PHOTOS", "ROOT", "Box", "Image", "Screen", "clip"]
+__all__ += ["field_kind", "film", "marker", "np", "o", "ostre", "photo", "sharp"]

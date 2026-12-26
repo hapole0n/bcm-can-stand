@@ -14,6 +14,7 @@ from pathlib import Path
 import numpy as np
 
 TABLE = Path("data") / "lamp_brightness.csv"
+FILM = Path("data") / "switches_film.csv"
 TURN_SIGNALS = ("L1", "L2", "L3", "L4")
 LONGEST_DARK_S = 0.8  # a turn signal that stays dark longer than this is disconnected
 
@@ -45,15 +46,27 @@ class Recording:
         return result
 
 
+def _rows(path: Path) -> list[dict[str, str]]:
+    """A table with a comment in front of it."""
+    return list(csv.DictReader(x for x in path.read_text(encoding="ascii").splitlines() if not x.startswith("#")))
+
+
+def _recording(clip: str, rows: list[dict[str, str]]) -> Recording:
+    values = {lamp: np.array([float(row[lamp]) for row in rows]) for lamp in TURN_SIGNALS}
+    return Recording(clip, np.array([float(row["time_s"]) for row in rows]), values)
+
+
+def load_film(root: Path | str = ".") -> Recording:
+    """Read data/switches_film.csv, the film on the first screen of the README. The rockers 3 and 4 are closed in it."""
+    return _recording("switches", _rows(Path(root) / FILM))
+
+
 def load(root: Path | str = ".") -> dict[str, Recording]:
     """Read data/lamp_brightness.csv."""
-    lines = [line for line in (Path(root) / TABLE).read_text(encoding="ascii").splitlines() if not line.startswith("#")]
-    rows = list(csv.DictReader(lines))
+    rows = _rows(Path(root) / TABLE)
     recordings = {}
     for clip in dict.fromkeys(row["clip"] for row in rows):
-        mine = [row for row in rows if row["clip"] == clip]
-        values = {lamp: np.array([float(row[lamp]) for row in mine]) for lamp in TURN_SIGNALS}
-        recordings[clip] = Recording(clip, np.array([float(row["time_s"]) for row in mine]), values)
+        recordings[clip] = _recording(clip, [row for row in rows if row["clip"] == clip])
     return recordings
 
 
@@ -121,6 +134,15 @@ def fit_blink(on: np.ndarray, off: np.ndarray, hz: Iterable[float] = tuple(np.ar
         start_s=rise % period,
         edges=len(b),
     )
+
+
+def fit_start(recording: Recording, lamp: str, hz: float, duty: float) -> float:
+    """Start of the first lit part, for a film too short to fit the frequency too. The middle of the best starts."""
+    starts = np.arange(0, 1 / hz, 0.005)
+    lit = recording.lit()[lamp]
+    same = [float((Blink(hz, 0, duty, 0, s, 0).lit(recording.times) == lit).mean()) for s in starts]
+    angle = np.exp(2j * np.pi * hz * starts[np.isclose(same, max(same))]).sum()
+    return float(np.angle(angle) / (2 * np.pi * hz)) % (1 / hz)
 
 
 def rocker_times(recording: Recording) -> dict[str, list[tuple[float, float]]]:
