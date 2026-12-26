@@ -37,6 +37,14 @@ class Drawing:
         self.wire(points, colour, 8)
         self.wire(points, "#ffffff", 3)
 
+    def earth(self, points) -> None:
+        """Protective earth, green and yellow and dashed, because no photo shows it."""
+        self.wire(points, "#f2d024", 6)
+        path = " ".join(f"{x},{y}" for x, y in points)
+        self.parts.append(
+            f'<polyline points="{path}" fill="none" stroke="#1a9850" stroke-width="6" stroke-dasharray="10 10"/>'
+        )
+
     def dot(self, x, y, colour, r=5) -> None:
         self.parts.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{colour}"/>')
 
@@ -96,7 +104,7 @@ def draw() -> None:
     d.text(30, 41, "wiring.svg: BCM stand", 19, bold=True, fill="#ffffff")
     d.rect(20, 54, W - 40, H - 76, "#ffffff", "#808080", 1)
 
-    d.box(50, 90, 210, 66, "Mains 230 V", "plug with earth", fill="#ffe9d6")
+    d.box(50, 90, 210, 66, "Mains 230 V", "power cord", fill="#ffe9d6")
     d.wire([(140, 156), (140, 210)], MAINS)
     d.wire([(160, 156), (160, 210)], "#1052ce")
     d.box(50, 210, 210, 66, "Q1 main switch", "230 V, two poles", fill="#ffe9d6")
@@ -104,6 +112,12 @@ def draw() -> None:
     d.wire([(160, 276), (160, 330)], "#1052ce")
     d.wire([(140, 300), (38, 300), (38, 725), (50, 725)], MAINS)
     d.wire([(160, 312), (30, 312), (30, 745), (50, 745)], "#1052ce")
+    earth = [(260, 123), (290, 123), (290, 318), (235, 318), (235, 330)]
+    d.earth(earth)
+    d.earth([(290, 318), (290, 640), (235, 640), (235, 690)])
+    d.text(306, 186, "protective earth of both", 15)
+    d.text(306, 206, "metal cases: must be there,", 15)
+    d.text(306, 226, "not visible on the photos", 15)
     d.box(50, 330, 210, 92, "G1 supply 12 V", "16.5 A, 198 W", "230 V in, 12 V DC out")
     d.box(50, 690, 210, 92, "G2 supply 5 V", "7 A, 35 W", "230 V in, 5 V DC out")
 
@@ -124,8 +138,9 @@ def draw() -> None:
 
     d.pair([(720, 580), (720, 690)], BUS)
     d.pair([(900, 580), (900, 690)], BUS)
-    d.text(708, 612, "low speed GMLAN", 15, "end")
-    d.text(708, 632, "33.3 kbit/s", 15, "end")
+    d.text(708, 603, "low speed GMLAN, 33.3 kbit/s", 15, "end")
+    d.text(708, 622, "single wire bus: one wire carries the signal,", 15, "end")
+    d.text(708, 641, "the photos do not show where the other one goes", 15, "end")
     d.text(914, 612, "high speed GMLAN, 500 kbit/s", 15)
     d.box(630, 690, 170, 92, "A2 CAN LOW", "SPI CAN interface", "can1")
     d.box(820, 690, 170, 92, "A3 CAN HIGH", "SPI CAN interface", "can0, 120 ohm closed")
@@ -171,11 +186,21 @@ def draw() -> None:
         y = 740 + i * 26
         d.wire([(1420, y), (1470, y)], colour, 5)
         d.text(1482, y + 5, name, 15)
+    d.earth([(1420, 922), (1470, 922)])
+    d.text(1482, 927, "protective earth, see note", 15)
     d.pair([(1420, 896), (1470, 896)], BUS)
     d.text(1482, 901, "twisted pair of a bus", 15)
-    d.text(50, 1000, "Earth of both supplies and pin numbers of the module are left out.", 16)
     d.text(
-        50, 1022, "Drawn in December 2026 from the photos and labels of the stand. It is not a construction manual.", 16
+        50,
+        1000,
+        "Pin numbers of the module are left out. Lamps are drawn as switched on the plus side, not measured.",
+        16,
+    )
+    d.text(
+        50,
+        1022,
+        "Drawn in December 2026 from photos and labels. Not a building instruction, least of all for the 230 V part.",
+        16,
     )
     d.save(ROOT / "hardware" / "wiring.svg")
 

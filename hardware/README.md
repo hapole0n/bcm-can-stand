@@ -34,11 +34,15 @@ The label that explains the four push buttons is cut off on my photo, so I do no
 ![Wiring diagram: supplies, module, eight rocker switches, twelve lamps, two buses, Raspberry Pi and screen](wiring.svg)
 
 The drawing is made by [`tools/draw_wiring.py`](../tools/draw_wiring.py). It shows what is connected with what. Pin numbers of
-the module are not in it.
+the module are not in it. It was drawn in December 2026 from photos and labels, nothing in it was measured. Three things
+follow from what is likely and not from a photo: the 5 V supply feeds the screen, the lamps are switched on the plus side,
+the position lamps have no switch.
 
 - A rocker switch sits between the module and one lamp. When it is open, the lamp stays dark and the module goes on
-  working. The position lamps L5 to L8 have no switch.
-- Each bus goes from the module to its CAN interface and to a BNC socket, as a twisted pair.
+  working. None of the eight labels names a position lamp, so L5 to L8 are drawn without a switch.
+- A twisted pair goes from the module to the CAN interface and to the BNC socket of each bus. High speed GMLAN needs both
+  wires, CAN H and CAN L. Low speed GMLAN is a single wire bus: one wire carries the signal, measured against ground. The photos
+  do not show what the second wire of that pair is connected to.
 - The interface of the high speed bus has its 120 ohm resistor switched on (jumper closed), see
   [this photo](../docs/diary/2025-11-25_02-38_can-interface.webp).
 - 230 V ends in the two supplies. Everything else works with 12 V or 5 V.
@@ -52,7 +56,9 @@ Ratings from the labels:
 | G1 | 12 V | 16.5 A | 198 W |
 | G2 | 5 V | 7 A | 35 W |
 
-The breaker of the 12 V circuit is a C16. Its 16 A are below the 16.5 A of the supply.
+The C16 breaker serves as a switch for the 12 V circuit here. It is no protection against a short circuit: a type C breaker
+trips at once only at 5 to 10 times its rating, 80 to 160 A, and the supply gives 16.5 A. A short circuit is limited by the
+supply alone. No fuses for single wires are visible on the photos.
 
 What the lamps of a real car would take, if they were all on, with the usual bulbs:
 
@@ -72,11 +78,16 @@ two CAN interfaces.
 
 ## Safety
 
-- Behind the main switch there are 230 V up to the input terminals of both supplies. The covers stay closed, the plug is pulled
-  before anybody works at the back of the board.
-- On the photos of November 2025 the screw terminals of the supplies can be touched from the front. Their 230 V side needs a
-  cover when a group works with the stand.
-- 12 V does not hurt, but the supply can deliver 16 A into a short circuit. The breaker of the 12 V circuit is switched off
+**This page describes one stand. It is not a building instruction, and the 230 V part must not be copied from it.** That part needs
+a qualified person, protective earth, covers over the terminals and a residual current device.
+
+- 230 V are always on the cable and on the input terminals of the main switch, also when it is off. When it is on, they
+  are on the input terminals of both supplies too. The plug is pulled before anybody works on the board.
+- On all photos here, also on the one with the labels, the screw terminals of the supplies can be touched from the front. I
+  have no photo with a cover.
+- Both supplies have metal cases, which must be connected to protective earth. The photos do not show whether they are. In the
+  drawing the earth is dashed for this reason.
+- 12 V does not hurt, but 16.5 A into a short circuit can make a thin wire hot enough to burn. The 12 V circuit is switched off
   before a wire is moved.
 - The case of the module is removed. Metal parts and wet hands stay away from the board.
 - The oscilloscope has its ground connected to protective earth. The clip of a probe goes to 0 V and nowhere else.
