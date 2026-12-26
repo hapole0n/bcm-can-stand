@@ -1,9 +1,9 @@
 """Public names for the identifiers that were seen on the stand.
 
 They come from opendbc by comma.ai (https://github.com/commaai/opendbc, MIT licence, Copyright (c) 2020 Comma.ai, Inc.),
-files gm_global_a_lowspeed_1818125.dbc and gm_global_a_powertrain.dbc. Only the few names that are needed are quoted.
+files gm_global_a_lowspeed_1818125.dbc and generator/gm/gm_global_a_powertrain.dbc. Only the names used here are quoted.
 These files describe other GM cars. That the same number means the same thing in the module of the stand is likely but
-not proven, and two lengths are different here.
+not proven, and three lengths are different here (parameter 0x132, 0F1 and 1E1).
 """
 
 from __future__ import annotations
