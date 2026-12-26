@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use the photos, the drawings or the code, please cite this repository."
+title: "BCM stand: a car body control module, twelve lamps and two live CAN buses for teaching"
+type: software
+authors:
+  - family-names: Kropyva
+    given-names: Oleh
+    email: mail@kropyva.com
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/hapole0n/bcm-can-stand"
+keywords: [can-bus, gmlan, automotive, body control module, teaching, oscilloscope]
+notes: "Engineering thesis, Lublin University of Technology, 2025. Photos, films and documents: CC BY 4.0."
