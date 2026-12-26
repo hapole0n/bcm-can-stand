@@ -199,7 +199,6 @@ def draw() -> None:
         frames.append(s)
     size = film.save_gif(frames, ASSETS / "panel.gif", 100, lossy=20)
     print("panel.gif", len(frames), "frames, colours and bytes", size)
-    frames[24].save(ASSETS / "panel.png")
 
 
 if __name__ == "__main__":
