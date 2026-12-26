@@ -63,7 +63,7 @@ def terminal() -> list[tuple[str, tuple[int, int, int]]]:
     i = frame.identifier
     return [
         ("$ gmlan photo whole-frame", o.WHITE),
-        (f"{len(finding.piece.text)} bits read from the photo", green),
+        (f"{finding.decoded.fields[-1].stop} bits read from the photo", green),
         (f"identifier {i}", blue),
         (f"  priority {i.priority}, parameter {i.parameter:03X}", blue),
         (f"  sent by module {i.source:03X}", blue),
