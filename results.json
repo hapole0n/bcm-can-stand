@@ -1,0 +1,291 @@
+{
+ "pictures": {
+  "whole-frame": {
+   "screen_bits": 251,
+   "misfit": 0.0556,
+   "found": [
+    {
+     "part": "frame",
+     "bits": 110,
+     "proof": "checksum",
+     "text": "whole frame 10264040 [5] 00 00 00 00 00, checksum 0734, checksum",
+     "raw": "01000001010011110010000010010000010000011010000010000010000010000010000010000010000010000010000111001101001011",
+     "identifier": "10264040",
+     "identifier_bits": 29,
+     "checksum": "0734",
+     "bit_us": 30.018,
+     "bit_us_error": 0.008
+    }
+   ]
+  },
+  "both-buses": {
+   "screen_bits": 100,
+   "misfit": 0.0478,
+   "found": [
+    {
+     "part": "end",
+     "bits": 41,
+     "proof": "checksum, one frame with zero bytes fits",
+     "text": "end of a frame, checksum 330D: 106B8040 [8] 00 00 00 00 00 00 00 00",
+     "raw": "00010000010000010000010001100110000110110",
+     "identifier": "106B8040",
+     "checksum": "330D",
+     "bit_us": 30.049,
+     "bit_us_error": 0.035
+    },
+    {
+     "part": "beginning",
+     "bits": 30,
+     "proof": "none, the end is not on the screen",
+     "text": "beginning of a frame, identifier 102CA040, last 4 bits not seen",
+     "raw": "010000010101111001010000010100",
+     "identifier": "102CA040",
+     "identifier_bits": 25,
+     "bit_us": 29.932,
+     "bit_us_error": 0.023
+    }
+   ]
+  },
+  "high-speed-burst": {
+   "screen_bits": 99,
+   "misfit": 0.039,
+   "found": []
+  },
+  "monitor": {
+   "screen_bits": 101,
+   "misfit": 0.0218,
+   "found": [
+    {
+     "part": "beginning",
+     "bits": 31,
+     "proof": "none, the end is not on the screen",
+     "text": "beginning of a frame, identifier 10264040, last 3 bits not seen",
+     "raw": "0100000101001111001000001001000",
+     "identifier": "10264040",
+     "identifier_bits": 26,
+     "bit_us": 29.431,
+     "bit_us_error": 0.027
+    }
+   ]
+  },
+  "lamps-lit": {
+   "screen_bits": 98,
+   "misfit": 0.1056,
+   "found": [
+    {
+     "part": "end",
+     "bits": 40,
+     "proof": "none",
+     "text": "end of a frame, 40 bits, not enough to name it",
+     "raw": "1110????1??0001?00001000110?110??0110110",
+     "bit_us": 30.742,
+     "bit_us_error": 0.101
+    },
+    {
+     "part": "beginning",
+     "bits": 29,
+     "proof": "none, the end is not on the screen",
+     "text": "beginning of a frame, identifier 102CA000, last 11 bits not seen",
+     "raw": "0100000101011110010100?001010",
+     "identifier": "102CA000",
+     "identifier_bits": 18,
+     "bit_us": 30.03,
+     "bit_us_error": 0.034
+    }
+   ]
+  },
+  "position-lamps": {
+   "screen_bits": 98,
+   "misfit": 0.0281,
+   "found": [
+    {
+     "part": "end",
+     "bits": 39,
+     "proof": "checksum, one frame with zero bytes fits",
+     "text": "end of a frame, checksum 4D5F: 102CC040 [8] 00 00 00 00 00 00 00 00",
+     "raw": "100000100000100000100100110101011111010",
+     "identifier": "102CC040",
+     "checksum": "4D5F",
+     "bit_us": 31.768,
+     "bit_us_error": 0.03
+    }
+   ]
+  },
+  "clip-003": {
+   "screen_bits": 100,
+   "misfit": 0.026,
+   "found": [
+    {
+     "part": "end",
+     "bits": 40,
+     "proof": "checksum, one frame with zero bytes fits",
+     "text": "end of a frame, checksum 53CE: 10220040 [8] 00 00 00 00 00 00 00 00",
+     "raw": "0010000010000010000010010100111100111010",
+     "identifier": "10220040",
+     "checksum": "53CE",
+     "bit_us": 29.828,
+     "bit_us_error": 0.035
+    },
+    {
+     "part": "beginning",
+     "bits": 31,
+     "proof": "none, the end is not on the screen",
+     "text": "beginning of a frame, identifier 10248040, last 3 bits not seen",
+     "raw": "0100000101001110010000010001000",
+     "identifier": "10248040",
+     "identifier_bits": 26,
+     "bit_us": 29.914,
+     "bit_us_error": 0.023
+    }
+   ]
+  },
+  "clip-006": {
+   "screen_bits": 100,
+   "misfit": 0.0165,
+   "found": [
+    {
+     "part": "end",
+     "bits": 10,
+     "proof": "none",
+     "text": "end of a frame, 10 bits, not enough to name it",
+     "raw": "0011010010",
+     "bit_us": 30.614,
+     "bit_us_error": 0.37
+    },
+    {
+     "part": "beginning",
+     "bits": 30,
+     "proof": "none, the end is not on the screen",
+     "text": "beginning of a frame, identifier 10210040, last 4 bits not seen",
+     "raw": "010000010100011010000010000100",
+     "identifier": "10210040",
+     "identifier_bits": 25,
+     "bit_us": 30.072,
+     "bit_us_error": 0.019
+    }
+   ]
+  },
+  "clip-024": {
+   "screen_bits": 100,
+   "misfit": 0.0124,
+   "found": [
+    {
+     "part": "beginning",
+     "bits": 36,
+     "proof": "none, the end is not on the screen",
+     "text": "beginning of a frame, identifier 1020C040",
+     "raw": "010000010100011001100000100100000100",
+     "identifier": "1020C040",
+     "identifier_bits": 29,
+     "bit_us": 30.003,
+     "bit_us_error": 0.019
+    }
+   ]
+  },
+  "clip-036": {
+   "screen_bits": 101,
+   "misfit": 0.0092,
+   "found": [
+    {
+     "part": "beginning",
+     "bits": 31,
+     "proof": "none, the end is not on the screen",
+     "text": "beginning of a frame, identifier 1022E040, last 3 bits not seen",
+     "raw": "0100000101000111011100000101000",
+     "identifier": "1022E040",
+     "identifier_bits": 26,
+     "bit_us": 30.025,
+     "bit_us_error": 0.01
+    }
+   ]
+  },
+  "clip-039": {
+   "screen_bits": 100,
+   "misfit": 0.009,
+   "found": [
+    {
+     "part": "beginning",
+     "bits": 30,
+     "proof": "none, the end is not on the screen",
+     "text": "beginning of a frame, identifier 10220040, last 5 bits not seen",
+     "raw": "010000010100011100000100000110",
+     "identifier": "10220040",
+     "identifier_bits": 24,
+     "bit_us": 30.345,
+     "bit_us_error": 0.018
+    }
+   ]
+  }
+ },
+ "levels": {
+  "low_speed_dominant_v": 4.76,
+  "high_speed_line_v": [
+   3.74,
+   3.62
+  ],
+  "high_speed_burst_us": [
+   147.1,
+   140.3
+  ],
+  "frame_0F1_us": 144.0
+ },
+ "blinking": {
+  "V42": {
+   "hz": 1.539,
+   "hz_error": 0.002,
+   "duty": 0.468,
+   "duty_error": 0.028,
+   "edges": 46,
+   "seconds": 17.7,
+   "disconnected_s": {
+    "L1": [
+     [
+      4.4,
+      10.1
+     ]
+    ],
+    "L2": [
+     [
+      5.1,
+      11.2
+     ]
+    ],
+    "L3": [
+     [
+      5.6,
+      11.9
+     ]
+    ],
+    "L4": [
+     [
+      7.0,
+      12.5
+     ]
+    ]
+   },
+   "model_agrees": 0.897,
+   "samples": 712
+  },
+  "V43": {
+   "hz": 1.561,
+   "hz_error": 0.021,
+   "duty": 0.436,
+   "duty_error": 0.045,
+   "edges": 12,
+   "seconds": 3.8,
+   "disconnected_s": {},
+   "model_agrees": 0.957,
+   "samples": 188
+  }
+ },
+ "virtual_log_10_s": {
+  "frames": 2844,
+  "high_speed_load": 0.043,
+  "low_speed_load": 0.173
+ },
+ "drawn_frames": {
+  "frames": 200,
+  "read_right": 199,
+  "wrong_but_accepted": 0
+ }
+}
