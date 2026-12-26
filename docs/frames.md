@@ -11,10 +11,14 @@ The labels on the board say CAN LOW and CAN HIGH. They mean the two speeds, not 
 |---|---|---|
 | name on the touch screen | LS GMLAN, `can1` | HS GMLAN, `can0` |
 | bit rate on the touch screen | 33333 bit/s | 500000 bit/s |
+| wires | single wire bus, the signal is measured against ground | two wires, CAN H and CAN L |
 | identifiers | 29 bits | 11 bits |
 | bit time measured on a photo | 30.02 us (30.00 expected) | too fast for the photos |
 | level of a dominant bit on the oscilloscope | about 4.8 V | about 3.7 V, one wire against ground |
 | one short frame | 3.2 ms | 0.14 ms |
+
+On the board a twisted pair is laid for both buses. For the low speed bus only one wire of it can carry the signal, what the
+other one is connected to is not visible on the photos.
 
 ![One frame of each bus on the same time axis](assets/speeds.png)
 
@@ -40,6 +44,8 @@ address of the sender. `10264040` is priority 4, parameter `0x132`, sender `0x04
 | `10210040` | `clip-006`, beginning, 25 of 29 bits | nothing | not seen | Vehicle_Speed_Information |
 | `10248040` | `clip-003`, beginning, 26 of 29 bits | nothing | not seen | Battery_Voltage |
 | `1022E040` | `clip-036`, beginning, 26 of 29 bits | nothing | not seen | Driven_Whl_Rotational_Stat_LS |
+
+The public file lists these frames with sender 0, so the names were found by the parameter alone.
 
 How the ends are read: the checksum and the zero bytes in front of it are on the screen, the identifier is not. The
 program computes the checksum of all 73,728 frames with priority 4, sender `0x040` and zero to eight zero bytes. Exactly one

@@ -33,7 +33,7 @@ minutę, światło przez 47 % czasu.
 | Moduł sterujący | BCM z Opla Astry J, z odsłoniętą płytką |
 | Lampki | 4 kierunkowskazy, 4 gabarytowe, 2 mijania, 2 stopu |
 | Usterki | 8 przełączników: kierunkowskazy, mijania i stop, każda lampka ma swój |
-| Magistrale | HS GMLAN 500 kbit/s, identyfikatory 11-bitowe; LS GMLAN 33,3 kbit/s, identyfikatory 29-bitowe |
+| Magistrale | HS GMLAN 500 kbit/s, identyfikatory 11-bitowe; LS GMLAN 33,3 kbit/s, jednoprzewodowa, identyfikatory 29-bitowe |
 | Komputer | Raspberry Pi 5, dwa interfejsy CAN, ekran dotykowy |
 | Pomiary | 2 gniazda BNC, po jednym na magistralę |
 | Zasilanie | wyłącznik główny 230 V, 12 V 16,5 A z wyłącznikiem DC, 5 V 7 A |
@@ -138,7 +138,7 @@ gmlan log virtual.log            # zliczanie ramek w zapisie candump
 
 `gmlan sim` to symulacja przygotowana na tę stronę, a nie program stanowiska. Lampki i przełączniki działają w niej jak prawdziwe, miganie ma
 zmierzoną częstotliwość. Identyfikatory pochodzą ze zdjęć. To, jak często ramki są wysyłane, ustaliłem sam, a bajty pięciu ramek, z których
-widać było tylko początek, mają wartość zero.
+widać było tylko początek, mają wartość zero. Licznik w ramce `1F3` widziałem w jednym położeniu, pozostałe są domysłem.
 
 ```
 hardware/    części, połączenia, bilans mocy, bezpieczeństwo
@@ -154,6 +154,9 @@ tools/       skrypty, które mierzą liczby i rysują obrazy
 ## Ograniczenia
 
 - Programu stanowiska tu nie ma, więc samo repozytorium nie wystarczy do uruchomienia modułu.
+- To opis, a nie instrukcja budowy. Części 230 V nie wolno na jego podstawie powtarzać: potrzebne są do niej osoba z uprawnieniami,
+  przewód ochronny, osłony i wyłącznik różnicowoprądowy. [Uwagi o bezpieczeństwie](hardware/README.md#safety) mówią, czego nie widać na
+  zdjęciach.
 - Ramki magistrali szybkiej odczytałem wzrokiem, bo jej bity są za krótkie na te zdjęcia.
 - Pięciu identyfikatorów magistrali wolnej nie potwierdza suma kontrolna, na ekranie było tylko ich pierwsze 25 do 29 bitów.
 - Znaczenie ramek pochodzi z list dla innych samochodów i nie zostało sprawdzone na Astrze J.

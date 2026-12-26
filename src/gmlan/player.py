@@ -1,7 +1,9 @@
 """A virtual bus that writes a log in the format of candump.
 
-The frames are the ones that were read from the photos and the clip of the stand. Their contents are kept as they were
-seen, rolling counters included. How often each frame is sent could not be read, so the periods below are my choice.
+The identifiers are the ones that were read from the photos and the clip of the stand. The bytes are those that were
+seen, with three exceptions. Five low speed frames were seen only at their beginning and get zero bytes. The counter of
+1F3 was seen in one step, the other steps are a guess. The counters of 0F1 and 1E1 go on in the order that fits what
+was seen. How often each frame is sent could not be read, so the periods below are my choice.
 The log is for trying the tools without hardware. It is not a recording.
 """
 

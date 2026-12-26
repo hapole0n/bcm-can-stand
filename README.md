@@ -32,7 +32,7 @@ minute, lit for 47 % of the time.
 | Control module | BCM of an Opel Astra J, board visible |
 | Lamps | 4 turn signals, 4 position lamps, 2 dipped beams, 2 stop lamps |
 | Faults | 8 rocker switches, one each for the turn signals, dipped beams and stop lamps |
-| Buses | HS GMLAN 500 kbit/s, 11-bit identifiers; LS GMLAN 33.3 kbit/s, 29-bit identifiers |
+| Buses | HS GMLAN 500 kbit/s, 11-bit identifiers; LS GMLAN 33.3 kbit/s, a single wire bus, 29-bit identifiers |
 | Computer | Raspberry Pi 5, two CAN interfaces, touch screen |
 | Measuring | 2 BNC sockets, one for each bus |
 | Power | 230 V main switch, 12 V 16.5 A with a DC breaker, 5 V 7 A |
@@ -137,7 +137,8 @@ gmlan log virtual.log            # count the frames of a candump log
 
 `gmlan sim` is a simulation that I made for this page, it is not the program of the stand. Lamps and switches follow the real ones,
 the blinking has the measured frequency. The identifiers are those from the photos. How often the frames are sent is my choice, and
-the bytes of the five frames of which only the beginning was seen are set to zero.
+the bytes of the five frames of which only the beginning was seen are set to zero. The counter in `1F3` was seen in one step, the
+other steps are a guess.
 
 ```
 hardware/    parts, wiring, power budget, safety
@@ -152,7 +153,9 @@ tools/       scripts that measure the numbers and draw the pictures
 
 ## Limitations
 
-- The program of the stand is not here, so this repository alone does not bring a module to life.
+- The program of the stand is not here, so this repository alone does not start a module.
+- This is a description and not a building instruction. The 230 V part must not be copied from it: it needs a qualified person,
+  protective earth, covers and a residual current device. The [safety notes](hardware/README.md#safety) say what the photos do not show.
 - The high speed frames were read by eye. Their bits are too short for the photos.
 - Five low speed identifiers have no checksum behind them, only their first 25 to 29 bits were on the screen.
 - What the frames mean comes from lists for other cars and was not checked on an Astra J.

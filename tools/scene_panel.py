@@ -151,7 +151,7 @@ def draw() -> None:
     base = Screen(840, 396)
     notes = {
         "panel": ["simulation made for this page, not the program of the stand"],
-        "bus": ["can0 500 kbit/s", "can1 33.3 kbit/s", "frames as on the photos, rates invented"],
+        "bus": ["500 and 33.3 kbit/s", "identifiers from photos, some bytes and all rates invented"],
         "chart": [f"turn signals {BLINK_HZ} Hz, as measured on the clips"],
     }
     left = base.window(8, 8, 376, 352, "panel.py", "lamp", status=notes["panel"])
