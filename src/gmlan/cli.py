@@ -83,7 +83,7 @@ def cmd_photo(args: argparse.Namespace) -> int:
     for name in args.name or names(args.root):
         reading = read_bits(Shot.load(name, args.root))
         found = [examine(piece) for piece in pieces(reading.text())]
-        print(f"{name}: {len(reading.bits)} bits on the screen, {len(found)} frame{'s' * (len(found) != 1)} or parts of them")
+        print(f"{name}: {len(reading.bits)} bits on the screen, frames or parts of frames: {len(found)}")
         for finding in found:
             print(f"  {finding}")
             if finding.identifier:

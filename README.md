@@ -136,7 +136,8 @@ gmlan log virtual.log            # count the frames of a candump log
 ![Simulation of the panel: lamps, rocker switches, frames of both buses](docs/assets/panel.gif)
 
 `gmlan sim` is a simulation that I made for this page, it is not the program of the stand. Lamps and switches follow the real ones,
-the blinking has the measured frequency. The frames are those from the photos, how often they are sent is my choice.
+the blinking has the measured frequency. The identifiers are those from the photos. How often the frames are sent is my choice, and
+the bytes of the five frames of which only the beginning was seen are set to zero.
 
 ```
 hardware/    parts, wiring, power budget, safety

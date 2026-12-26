@@ -137,7 +137,8 @@ gmlan log virtual.log            # zliczanie ramek w zapisie candump
 ![Symulacja panelu: lampki, przełączniki, ramki obu magistral](docs/assets/panel.gif)
 
 `gmlan sim` to symulacja przygotowana na tę stronę, a nie program stanowiska. Lampki i przełączniki działają w niej jak prawdziwe, miganie ma
-zmierzoną częstotliwość. Ramki pochodzą ze zdjęć, a to, jak często są wysyłane, ustaliłem sam.
+zmierzoną częstotliwość. Identyfikatory pochodzą ze zdjęć. To, jak często ramki są wysyłane, ustaliłem sam, a bajty pięciu ramek, z których
+widać było tylko początek, mają wartość zero.
 
 ```
 hardware/    części, połączenia, bilans mocy, bezpieczeństwo
