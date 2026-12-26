@@ -1,6 +1,6 @@
 """Measure every number that the README quotes and write them to results.json.
 
-python tools/measure.py            all of it, about ten minutes on a laptop
+python tools/measure.py            all of it, about ten minutes of processor time
 python tools/measure.py --quick    without the two series with hundreds of pictures
 """
 
