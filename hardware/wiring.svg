@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1060" width="1680" height="1060" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1680" height="1060" fill="#008080" stroke="none" stroke-width="0"/>
+<rect x="12" y="12" width="1656" height="1036" fill="#c0c0c0" stroke="#000000" stroke-width="2"/>
+<rect x="18" y="18" width="1644" height="32" fill="#000080" stroke="none" stroke-width="0"/>
+<text x="30" y="41" font-size="19" text-anchor="start" font-weight="bold" fill="#ffffff">wiring.svg: BCM stand</text>
+<rect x="20" y="54" width="1640" height="984" fill="#ffffff" stroke="#808080" stroke-width="1"/>
+<rect x="50" y="90" width="210" height="66" fill="#ffe9d6" stroke="#000000" stroke-width="2"/>
+<text x="155.0" y="116" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">Mains 230 V</text>
+<text x="155.0" y="140" font-size="15" text-anchor="middle" fill="#000000">power cord</text>
+<polyline points="140,156 140,210" fill="none" stroke="#7a4a1e" stroke-width="3"/>
+<polyline points="160,156 160,210" fill="none" stroke="#1052ce" stroke-width="3"/>
+<rect x="50" y="210" width="210" height="66" fill="#ffe9d6" stroke="#000000" stroke-width="2"/>
+<text x="155.0" y="236" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">Q1 main switch</text>
+<text x="155.0" y="260" font-size="15" text-anchor="middle" fill="#000000">230 V, two poles</text>
+<polyline points="140,276 140,330" fill="none" stroke="#7a4a1e" stroke-width="3"/>
+<polyline points="160,276 160,330" fill="none" stroke="#1052ce" stroke-width="3"/>
+<polyline points="140,300 38,300 38,725 50,725" fill="none" stroke="#7a4a1e" stroke-width="3"/>
+<polyline points="160,312 30,312 30,745 50,745" fill="none" stroke="#1052ce" stroke-width="3"/>
+<polyline points="260,123 290,123 290,318 235,318 235,330" fill="none" stroke="#f2d024" stroke-width="6"/>
+<polyline points="260,123 290,123 290,318 235,318 235,330" fill="none" stroke="#1a9850" stroke-width="6" stroke-dasharray="10 10"/>
+<polyline points="290,318 290,640 235,640 235,690" fill="none" stroke="#f2d024" stroke-width="6"/>
+<polyline points="290,318 290,640 235,640 235,690" fill="none" stroke="#1a9850" stroke-width="6" stroke-dasharray="10 10"/>
+<text x="306" y="186" font-size="15" text-anchor="start" fill="#000000">protective earth of both</text>
+<text x="306" y="206" font-size="15" text-anchor="start" fill="#000000">metal cases: only partly</text>
+<text x="306" y="226" font-size="15" text-anchor="start" fill="#000000">on the photos, not measured</text>
+<rect x="50" y="330" width="210" height="92" fill="#f4f1e6" stroke="#000000" stroke-width="2"/>
+<text x="155.0" y="356" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">G1 supply 12 V</text>
+<text x="155.0" y="380" font-size="15" text-anchor="middle" fill="#000000">16.5 A, 198 W</text>
+<text x="155.0" y="401" font-size="15" text-anchor="middle" fill="#000000">230 V in, 12 V DC out</text>
+<rect x="50" y="690" width="210" height="92" fill="#f4f1e6" stroke="#000000" stroke-width="2"/>
+<text x="155.0" y="716" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">G2 supply 5 V</text>
+<text x="155.0" y="740" font-size="15" text-anchor="middle" fill="#000000">7 A, 35 W</text>
+<text x="155.0" y="761" font-size="15" text-anchor="middle" fill="#000000">230 V in, 5 V DC out</text>
+<polyline points="260,360 340,360" fill="none" stroke="#d02020" stroke-width="5"/>
+<polyline points="260,390 340,390" fill="none" stroke="#202020" stroke-width="5"/>
+<rect x="340" y="330" width="200" height="92" fill="#ffdede" stroke="#000000" stroke-width="2"/>
+<text x="440.0" y="356" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">Q2 DC breaker</text>
+<text x="440.0" y="380" font-size="15" text-anchor="middle" fill="#000000">C16, two poles</text>
+<text x="440.0" y="401" font-size="15" text-anchor="middle" fill="#000000">switches the 12 V circuit</text>
+<polyline points="540,360 640,360" fill="none" stroke="#d02020" stroke-width="5"/>
+<polyline points="540,390 640,390" fill="none" stroke="#202020" stroke-width="5"/>
+<text x="590" y="350" font-size="15" text-anchor="middle" fill="#000000">+12 V</text>
+<text x="590" y="412" font-size="15" text-anchor="middle" fill="#000000">0 V</text>
+<rect x="640" y="90" width="340" height="490" fill="#dcefdc" stroke="#000000" stroke-width="2"/>
+<text x="660" y="120" font-size="19" text-anchor="start" font-weight="bold" fill="#000000">A1 body control</text>
+<text x="660" y="144" font-size="19" text-anchor="start" font-weight="bold" fill="#000000">module (BCM)</text>
+<text x="660" y="168" font-size="15" text-anchor="start" fill="#000000">Opel Astra J</text>
+<text x="656" y="366" font-size="14" text-anchor="start" fill="#000000">supply</text>
+<text x="1155" y="84" font-size="16" text-anchor="middle" font-weight="bold" fill="#000000">rocker switch</text>
+<text x="1315" y="84" font-size="16" text-anchor="middle" font-weight="bold" fill="#000000">lamp</text>
+<text x="970" y="133" font-size="14" text-anchor="end" fill="#000000">turn signal, front left</text>
+<polyline points="980,128 1125,128" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1125" cy="128" r="4" fill="#000000"/>
+<polyline points="1125,128 1180,113" fill="none" stroke="#000000" stroke-width="3"/>
+<circle cx="1185" cy="128" r="4" fill="#000000"/>
+<polyline points="1185,128 1300,128" fill="none" stroke="#d02020" stroke-width="3"/>
+<text x="1108" y="122" font-size="14" text-anchor="end" font-weight="bold" fill="#000000">1</text>
+<circle cx="1315" cy="128" r="14" fill="#f2b233" stroke="#000" stroke-width="2"/>
+<polyline points="1306,119 1324,137" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,137 1324,119" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="123" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L1</text>
+<polyline points="1329,128 1420,128" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="128" r="4" fill="#202020"/>
+<text x="970" y="171" font-size="14" text-anchor="end" fill="#000000">turn signal, front right</text>
+<polyline points="980,166 1125,166" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1125" cy="166" r="4" fill="#000000"/>
+<polyline points="1125,166 1180,151" fill="none" stroke="#000000" stroke-width="3"/>
+<circle cx="1185" cy="166" r="4" fill="#000000"/>
+<polyline points="1185,166 1300,166" fill="none" stroke="#d02020" stroke-width="3"/>
+<text x="1108" y="160" font-size="14" text-anchor="end" font-weight="bold" fill="#000000">2</text>
+<circle cx="1315" cy="166" r="14" fill="#f2b233" stroke="#000" stroke-width="2"/>
+<polyline points="1306,157 1324,175" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,175 1324,157" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="161" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L2</text>
+<polyline points="1329,166 1420,166" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="166" r="4" fill="#202020"/>
+<text x="970" y="209" font-size="14" text-anchor="end" fill="#000000">turn signal, rear left</text>
+<polyline points="980,204 1125,204" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1125" cy="204" r="4" fill="#000000"/>
+<polyline points="1125,204 1180,189" fill="none" stroke="#000000" stroke-width="3"/>
+<circle cx="1185" cy="204" r="4" fill="#000000"/>
+<polyline points="1185,204 1300,204" fill="none" stroke="#d02020" stroke-width="3"/>
+<text x="1108" y="198" font-size="14" text-anchor="end" font-weight="bold" fill="#000000">3</text>
+<circle cx="1315" cy="204" r="14" fill="#f2b233" stroke="#000" stroke-width="2"/>
+<polyline points="1306,195 1324,213" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,213 1324,195" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="199" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L3</text>
+<polyline points="1329,204 1420,204" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="204" r="4" fill="#202020"/>
+<text x="970" y="247" font-size="14" text-anchor="end" fill="#000000">turn signal, rear right</text>
+<polyline points="980,242 1125,242" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1125" cy="242" r="4" fill="#000000"/>
+<polyline points="1125,242 1180,227" fill="none" stroke="#000000" stroke-width="3"/>
+<circle cx="1185" cy="242" r="4" fill="#000000"/>
+<polyline points="1185,242 1300,242" fill="none" stroke="#d02020" stroke-width="3"/>
+<text x="1108" y="236" font-size="14" text-anchor="end" font-weight="bold" fill="#000000">4</text>
+<circle cx="1315" cy="242" r="14" fill="#f2b233" stroke="#000" stroke-width="2"/>
+<polyline points="1306,233 1324,251" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,251 1324,233" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="237" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L4</text>
+<polyline points="1329,242 1420,242" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="242" r="4" fill="#202020"/>
+<text x="970" y="285" font-size="14" text-anchor="end" fill="#000000">position, front left</text>
+<polyline points="980,280 1300,280" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1315" cy="280" r="14" fill="#ffffff" stroke="#000" stroke-width="2"/>
+<polyline points="1306,271 1324,289" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,289 1324,271" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="275" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L5</text>
+<polyline points="1329,280 1420,280" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="280" r="4" fill="#202020"/>
+<text x="970" y="323" font-size="14" text-anchor="end" fill="#000000">position, front right</text>
+<polyline points="980,318 1300,318" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1315" cy="318" r="14" fill="#ffffff" stroke="#000" stroke-width="2"/>
+<polyline points="1306,309 1324,327" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,327 1324,309" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="313" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L6</text>
+<polyline points="1329,318 1420,318" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="318" r="4" fill="#202020"/>
+<text x="970" y="361" font-size="14" text-anchor="end" fill="#000000">position, rear left</text>
+<polyline points="980,356 1300,356" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1315" cy="356" r="14" fill="#e05050" stroke="#000" stroke-width="2"/>
+<polyline points="1306,347 1324,365" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,365 1324,347" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="351" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L7</text>
+<polyline points="1329,356 1420,356" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="356" r="4" fill="#202020"/>
+<text x="970" y="399" font-size="14" text-anchor="end" fill="#000000">position, rear right</text>
+<polyline points="980,394 1300,394" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1315" cy="394" r="14" fill="#e05050" stroke="#000" stroke-width="2"/>
+<polyline points="1306,385 1324,403" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,403 1324,385" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="389" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L8</text>
+<polyline points="1329,394 1420,394" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="394" r="4" fill="#202020"/>
+<text x="970" y="437" font-size="14" text-anchor="end" fill="#000000">dipped beam, front left</text>
+<polyline points="980,432 1125,432" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1125" cy="432" r="4" fill="#000000"/>
+<polyline points="1125,432 1180,417" fill="none" stroke="#000000" stroke-width="3"/>
+<circle cx="1185" cy="432" r="4" fill="#000000"/>
+<polyline points="1185,432 1300,432" fill="none" stroke="#d02020" stroke-width="3"/>
+<text x="1108" y="426" font-size="14" text-anchor="end" font-weight="bold" fill="#000000">5</text>
+<circle cx="1315" cy="432" r="14" fill="#ffffff" stroke="#000" stroke-width="2"/>
+<polyline points="1306,423 1324,441" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,441 1324,423" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="427" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L9</text>
+<polyline points="1329,432 1420,432" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="432" r="4" fill="#202020"/>
+<text x="970" y="475" font-size="14" text-anchor="end" fill="#000000">dipped beam, front right</text>
+<polyline points="980,470 1125,470" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1125" cy="470" r="4" fill="#000000"/>
+<polyline points="1125,470 1180,455" fill="none" stroke="#000000" stroke-width="3"/>
+<circle cx="1185" cy="470" r="4" fill="#000000"/>
+<polyline points="1185,470 1300,470" fill="none" stroke="#d02020" stroke-width="3"/>
+<text x="1108" y="464" font-size="14" text-anchor="end" font-weight="bold" fill="#000000">6</text>
+<circle cx="1315" cy="470" r="14" fill="#ffffff" stroke="#000" stroke-width="2"/>
+<polyline points="1306,461 1324,479" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,479 1324,461" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="465" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L10</text>
+<polyline points="1329,470 1420,470" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="470" r="4" fill="#202020"/>
+<text x="970" y="513" font-size="14" text-anchor="end" fill="#000000">stop, rear left</text>
+<polyline points="980,508 1125,508" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1125" cy="508" r="4" fill="#000000"/>
+<polyline points="1125,508 1180,493" fill="none" stroke="#000000" stroke-width="3"/>
+<circle cx="1185" cy="508" r="4" fill="#000000"/>
+<polyline points="1185,508 1300,508" fill="none" stroke="#d02020" stroke-width="3"/>
+<text x="1108" y="502" font-size="14" text-anchor="end" font-weight="bold" fill="#000000">7</text>
+<circle cx="1315" cy="508" r="14" fill="#e05050" stroke="#000" stroke-width="2"/>
+<polyline points="1306,499 1324,517" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,517 1324,499" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="503" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L11</text>
+<polyline points="1329,508 1420,508" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="508" r="4" fill="#202020"/>
+<text x="970" y="551" font-size="14" text-anchor="end" fill="#000000">stop, rear right</text>
+<polyline points="980,546 1125,546" fill="none" stroke="#d02020" stroke-width="3"/>
+<circle cx="1125" cy="546" r="4" fill="#000000"/>
+<polyline points="1125,546 1180,531" fill="none" stroke="#000000" stroke-width="3"/>
+<circle cx="1185" cy="546" r="4" fill="#000000"/>
+<polyline points="1185,546 1300,546" fill="none" stroke="#d02020" stroke-width="3"/>
+<text x="1108" y="540" font-size="14" text-anchor="end" font-weight="bold" fill="#000000">8</text>
+<circle cx="1315" cy="546" r="14" fill="#e05050" stroke="#000" stroke-width="2"/>
+<polyline points="1306,537 1324,555" fill="none" stroke="#000000" stroke-width="1.5"/>
+<polyline points="1306,555 1324,537" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1336" y="541" font-size="14" text-anchor="start" font-weight="bold" fill="#000000">L12</text>
+<polyline points="1329,546 1420,546" fill="none" stroke="#202020" stroke-width="3"/>
+<circle cx="1420" cy="546" r="4" fill="#202020"/>
+<polyline points="1420,128 1420,576" fill="none" stroke="#202020" stroke-width="4"/>
+<polyline points="1406,578 1434,578" fill="none" stroke="#202020" stroke-width="3"/>
+<polyline points="1411,584 1429,584" fill="none" stroke="#202020" stroke-width="3"/>
+<polyline points="1416,590 1424,590" fill="none" stroke="#202020" stroke-width="3"/>
+<polyline points="720,580 720,690" fill="none" stroke="#e06a00" stroke-width="8"/>
+<polyline points="720,580 720,690" fill="none" stroke="#ffffff" stroke-width="3"/>
+<polyline points="900,580 900,690" fill="none" stroke="#e06a00" stroke-width="8"/>
+<polyline points="900,580 900,690" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text x="708" y="603" font-size="15" text-anchor="end" fill="#000000">low speed GMLAN, 33.3 kbit/s</text>
+<text x="708" y="622" font-size="15" text-anchor="end" fill="#000000">single wire bus: one wire carries the signal,</text>
+<text x="708" y="641" font-size="15" text-anchor="end" fill="#000000">the photos do not show where the other one goes</text>
+<text x="914" y="612" font-size="15" text-anchor="start" fill="#000000">high speed GMLAN, 500 kbit/s</text>
+<rect x="630" y="690" width="170" height="92" fill="#f4f1e6" stroke="#000000" stroke-width="2"/>
+<text x="715.0" y="716" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">A2 CAN LOW</text>
+<text x="715.0" y="740" font-size="15" text-anchor="middle" fill="#000000">SPI CAN interface</text>
+<text x="715.0" y="761" font-size="15" text-anchor="middle" fill="#000000">can1</text>
+<rect x="820" y="690" width="170" height="92" fill="#f4f1e6" stroke="#000000" stroke-width="2"/>
+<text x="905.0" y="716" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">A3 CAN HIGH</text>
+<text x="905.0" y="740" font-size="15" text-anchor="middle" fill="#000000">SPI CAN interface</text>
+<text x="905.0" y="761" font-size="15" text-anchor="middle" fill="#000000">can0, 120 ohm closed</text>
+<polyline points="720,655 1120,655 1120,700" fill="none" stroke="#e06a00" stroke-width="8"/>
+<polyline points="720,655 1120,655 1120,700" fill="none" stroke="#ffffff" stroke-width="3"/>
+<circle cx="720" cy="655" r="7" fill="#e06a00"/>
+<polyline points="900,635 1290,635 1290,700" fill="none" stroke="#e06a00" stroke-width="8"/>
+<polyline points="900,635 1290,635 1290,700" fill="none" stroke="#ffffff" stroke-width="3"/>
+<circle cx="900" cy="635" r="7" fill="#e06a00"/>
+<rect x="1050" y="700" width="140" height="70" fill="#f4f1e6" stroke="#000000" stroke-width="2"/>
+<text x="1120.0" y="726" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">X1 BNC</text>
+<text x="1120.0" y="750" font-size="15" text-anchor="middle" fill="#000000">LOW</text>
+<rect x="1220" y="700" width="140" height="70" fill="#f4f1e6" stroke="#000000" stroke-width="2"/>
+<text x="1290.0" y="726" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">X2 BNC</text>
+<text x="1290.0" y="750" font-size="15" text-anchor="middle" fill="#000000">HIGH</text>
+<polyline points="1120,770 1120,850" fill="none" stroke="#404040" stroke-width="5"/>
+<polyline points="1290,770 1290,850" fill="none" stroke="#404040" stroke-width="5"/>
+<rect x="1050" y="850" width="310" height="92" fill="#e4e4ee" stroke="#000000" stroke-width="2"/>
+<text x="1205.0" y="876" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">Oscilloscope</text>
+<text x="1205.0" y="900" font-size="15" text-anchor="middle" fill="#000000">Hantek DSO2D15, channel 1 and 2</text>
+<text x="1205.0" y="921" font-size="15" text-anchor="middle" fill="#000000">not a part of the board</text>
+<polyline points="690,782 690,850" fill="none" stroke="#7a3b96" stroke-width="5"/>
+<polyline points="870,782 870,850" fill="none" stroke="#7a3b96" stroke-width="5"/>
+<text x="780" y="822" font-size="14" text-anchor="middle" fill="#7a3b96">SPI, interrupt, 5 wires each</text>
+<rect x="630" y="850" width="360" height="92" fill="#f4f1e6" stroke="#000000" stroke-width="2"/>
+<text x="810.0" y="876" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">A4 Raspberry Pi 5</text>
+<text x="810.0" y="900" font-size="15" text-anchor="middle" fill="#000000">fan, breadboard for the interfaces</text>
+<text x="810.0" y="921" font-size="15" text-anchor="middle" fill="#000000">runs the program of the stand</text>
+<polyline points="260,725 310,725 310,890 340,890" fill="none" stroke="#c47622" stroke-width="5"/>
+<polyline points="260,750 290,750 290,915 340,915" fill="none" stroke="#202020" stroke-width="5"/>
+<rect x="340" y="850" width="200" height="92" fill="#f4f1e6" stroke="#000000" stroke-width="2"/>
+<text x="440.0" y="876" font-size="18" text-anchor="middle" font-weight="bold" fill="#000000">A5 touch screen</text>
+<text x="440.0" y="900" font-size="15" text-anchor="middle" fill="#000000">two tabs: LS GMLAN,</text>
+<text x="440.0" y="921" font-size="15" text-anchor="middle" fill="#000000">HS GMLAN</text>
+<polyline points="310,725 590,725 590,880 630,880" fill="none" stroke="#c47622" stroke-width="5"/>
+<circle cx="310" cy="725" r="6" fill="#c47622"/>
+<polyline points="290,750 570,750 570,865 630,865" fill="none" stroke="#202020" stroke-width="5"/>
+<circle cx="290" cy="750" r="6" fill="#202020"/>
+<polyline points="540,920 630,920" fill="none" stroke="#1a9850" stroke-width="5"/>
+<text x="585" y="945" font-size="14" text-anchor="middle" fill="#1a9850">HDMI, USB</text>
+<text x="420" y="716" font-size="15" text-anchor="middle" fill="#000000">+5 V</text>
+<text x="1420" y="640" font-size="15" text-anchor="start" fill="#000000">Four push buttons SW1 to SW4</text>
+<text x="1420" y="662" font-size="15" text-anchor="start" fill="#000000">are on the board and not drawn:</text>
+<text x="1420" y="684" font-size="15" text-anchor="start" fill="#000000">see hardware/README.md</text>
+<polyline points="1420,740 1470,740" fill="none" stroke="#7a4a1e" stroke-width="5"/>
+<text x="1482" y="745" font-size="15" text-anchor="start" fill="#000000">230 V, line</text>
+<polyline points="1420,766 1470,766" fill="none" stroke="#1052ce" stroke-width="5"/>
+<text x="1482" y="771" font-size="15" text-anchor="start" fill="#000000">230 V, neutral</text>
+<polyline points="1420,792 1470,792" fill="none" stroke="#d02020" stroke-width="5"/>
+<text x="1482" y="797" font-size="15" text-anchor="start" fill="#000000">+12 V</text>
+<polyline points="1420,818 1470,818" fill="none" stroke="#202020" stroke-width="5"/>
+<text x="1482" y="823" font-size="15" text-anchor="start" fill="#000000">0 V</text>
+<polyline points="1420,844 1470,844" fill="none" stroke="#c47622" stroke-width="5"/>
+<text x="1482" y="849" font-size="15" text-anchor="start" fill="#000000">+5 V</text>
+<polyline points="1420,870 1470,870" fill="none" stroke="#7a3b96" stroke-width="5"/>
+<text x="1482" y="875" font-size="15" text-anchor="start" fill="#000000">SPI</text>
+<polyline points="1420,922 1470,922" fill="none" stroke="#f2d024" stroke-width="6"/>
+<polyline points="1420,922 1470,922" fill="none" stroke="#1a9850" stroke-width="6" stroke-dasharray="10 10"/>
+<text x="1482" y="927" font-size="15" text-anchor="start" fill="#000000">protective earth, see note</text>
+<polyline points="1420,896 1470,896" fill="none" stroke="#e06a00" stroke-width="8"/>
+<polyline points="1420,896 1470,896" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text x="1482" y="901" font-size="15" text-anchor="start" fill="#000000">twisted pair of a bus</text>
+<text x="50" y="1000" font-size="16" text-anchor="start" fill="#000000">Pin numbers of the module are left out. Lamps are drawn as switched on the plus side, not measured.</text>
+<text x="50" y="1022" font-size="16" text-anchor="start" fill="#000000">Drawn in December 2026 from photos and labels. Not a building instruction, least of all for the 230 V part.</text>
+</svg>
