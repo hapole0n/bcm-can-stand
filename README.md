@@ -172,8 +172,8 @@ Full films: [switches](https://github.com/hapole0n/bcm-can-stand/releases/downlo
 [wires](https://github.com/hapole0n/bcm-can-stand/releases/download/v1.0.0/wires.mp4),
 [the night](https://github.com/hapole0n/bcm-can-stand/releases/download/v1.0.0/night.mp4).
 
-The photos in `docs/diary/` were put into git in December 2026, each commit carries the date of its photo. Everything else
-carries the day on which it was written.
+The photos in `docs/diary/` were put into git in December 2026, each commit carries the date of its photo. On the
+photo of 30 October the screen of a phone was blurred at that time. Everything else carries the day on which it was written.
 
 Code: [MIT](LICENSE). Photos, films, drawings and documents: [CC BY 4.0](LICENSE-docs). Names of frames: opendbc, MIT. Fonts in the
 pictures: Liberation and VT323, SIL Open Font License. Contact: [mail@kropyva.com](mailto:mail@kropyva.com)

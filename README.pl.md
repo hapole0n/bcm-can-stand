@@ -173,8 +173,8 @@ Filmy w całości: [przełączniki](https://github.com/hapole0n/bcm-can-stand/re
 [przewody](https://github.com/hapole0n/bcm-can-stand/releases/download/v1.0.0/wires.mp4),
 [noc](https://github.com/hapole0n/bcm-can-stand/releases/download/v1.0.0/night.mp4).
 
-Zdjęcia z `docs/diary/` trafiły do gita w grudniu 2026, a każdy commit ma datę swojego zdjęcia. Cała reszta ma datę dnia, w którym
-powstała.
+Zdjęcia z `docs/diary/` trafiły do gita w grudniu 2026, a każdy commit ma datę swojego zdjęcia. Na zdjęciu z
+30 października ekran telefonu został wtedy rozmyty. Cała reszta ma datę dnia, w którym powstała.
 
 Kod: [MIT](LICENSE). Zdjęcia, filmy, rysunki i dokumenty: [CC BY 4.0](LICENSE-docs). Nazwy ramek: opendbc, MIT. Czcionki na
 obrazach: Liberation i VT323, SIL Open Font License. Kontakt: [mail@kropyva.com](mailto:mail@kropyva.com)
