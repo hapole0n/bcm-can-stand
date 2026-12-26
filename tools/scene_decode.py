@@ -1,8 +1,8 @@
-"""decode.gif: the frame 10264040 is read from the photo, bit by bit. Everything shown is computed by the package."""
+"""decode.webp: the frame 10264040 is read from the photo, bit by bit. Everything shown is computed by the package."""
 
 from __future__ import annotations
 
-from common import ASSETS, FIELD_COLOURS, ROOT, Box, Screen, dithered, field_kind, film, marker, o
+from common import ASSETS, FIELD_COLOURS, ROOT, Box, Image, Screen, field_kind, marker, o, ostre
 
 from gmlan.draw import HIGH_ROW, ZERO_ROW
 from gmlan.fragments import examine, pieces
@@ -32,11 +32,11 @@ def draw() -> None:
     for i in stuffed:
         owner.setdefault(i, owner.get(i - 1))
 
-    base = Screen(840, 412)
+    base = ostre.Ostry(840, 412)
     left = base.window(8, 8, 262, 212, "scope-whole-frame.webp", "photos", status=["1. photo", "788 x 1400 px"])
     picture = Box(left.x + 1, left.y + 1, left.w - 2, left.h - 2)
     k = picture.w / (CROP[2] - CROP[0])
-    base.photo(picture, dithered(shot_photo(shot), picture.w, picture.h, 26))
+    base.foto(picture, fitted(shot_photo(shot), picture))
     corners = [
         (picture.x + (x - CROP[0]) * k, picture.y + (y - CROP[1]) * picture.h / (CROP[3] - CROP[1]))
         for x, y in shot.corners
@@ -45,7 +45,7 @@ def draw() -> None:
     right = base.window(276, 8, 556, 212, "flat.png", "scope", status=facts)
     view = Box(right.x + 2, right.y + 1, right.w - 4, right.h - 12)
     box = tuple(int(v * PX) for v in (VIEW_X[0], VIEW_Y[0], VIEW_X[1], VIEW_Y[1]))
-    base.photo(view, dithered(flat.crop(box), view.w, view.h, 26))
+    base.foto(view, fitted(flat.crop(box), view))
     low = base.window(8, 226, 824, 150, "gmlan photo whole-frame", "term", status=["3. bits, fields, checksum"])
     base.taskbar([("photos", "photo"), ("scope", "flat.png"), ("term", "gmlan")], "10264040", active=2)
 
@@ -64,7 +64,7 @@ def draw() -> None:
             s.d.line([*[(round(x), round(y)) for x, y in corners], tuple(map(round, corners[0]))], fill=o.RED)
         s.rect(Box(low.x, low.y, low.w, low.h), o.WHITE)
         s.text(low.x + 10, low.y + 8, "The four corners of the graticule turn the photo into a flat picture.", "ui")
-        frames.append(s)
+        frames.append(s.gotowa())
         times.append(260 if step < 4 else 900)
 
     def table(s: Screen, done: int) -> None:
@@ -123,12 +123,16 @@ def draw() -> None:
         x = column(done)
         s.d.line([(x, view.y), (x, strip.b)], fill=(255, 214, 64))
         table(s, done)
-        frames.append(s)
+        frames.append(s.gotowa())
         times.append(100)
     times[-1] = 4500
-    size = film.save_gif(frames, ASSETS / "decode.gif", times, lossy=20)
-    frames[-1].save(ASSETS / "decode.png")
-    print("decode.gif", len(frames), "frames, colours and bytes", size)
+    size = ostre.zapisz(frames, ASSETS / "decode.webp", times, quality=88)
+    print("decode.webp", len(frames), "frames,", size, "bytes")
+
+
+def fitted(picture: Image.Image, b: Box) -> Image.Image:
+    """A picture in the full resolution of a box."""
+    return picture.convert("RGB").resize((2 * b.w, 2 * b.h), Image.Resampling.LANCZOS)
 
 
 def shot_photo(shot: Shot):

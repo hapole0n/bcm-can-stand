@@ -1,4 +1,4 @@
-"""faults.webp, monitor.webp, behind.webp and night.webp: the films of the stand in windows, with what was read from them."""
+"""faults.webp, monitor.webp, behind.webp and night.webp: films of the stand and what was read from them."""
 
 from __future__ import annotations
 
@@ -71,6 +71,7 @@ def monitor() -> None:
     w, h = ostre.Ostry.picture_size(252, 430)
     film = clip("night.mp4", w, h, 0, seconds, fps, cy=0.42, sharpen=0.4)
     pictures = json.loads((ROOT / "results.json").read_text(encoding="utf-8"))["pictures"]
+    blue = (120, 200, 250)
     lines = [(0.0, "$ gmlan photo clip-003 clip-006 clip-024 clip-036 clip-039", o.WHITE)]
     for name, reading in pictures.items():
         if name.startswith("clip-"):
@@ -78,10 +79,10 @@ def monitor() -> None:
             lines.append((at, f"{name}, second {at:.2f} of the film", (150, 150, 150)))
             for part in reading["found"]:
                 if part.get("checksum"):
-                    lines.append((at, f"  {part['identifier']}  end of a frame, checksum {part['checksum']}", (120, 200, 250)))
+                    lines.append((at, f"  {part['identifier']}  end of a frame, checksum {part['checksum']}", blue))
                 elif "identifier" in part:
                     seen = f"{part['identifier_bits']} of 29 bits"
-                    lines.append((at, f"  {part['identifier']}  beginning of a frame, {seen}", (120, 200, 250)))
+                    lines.append((at, f"  {part['identifier']}  beginning of a frame, {seen}", blue))
     notes = [
         (2.6, "touch screen, tab LS GMLAN: can1, 33333 bit/s"),
         (5.0, "touch screen, tab HS GMLAN: can0, 500000 bit/s"),
@@ -125,7 +126,7 @@ def behind() -> None:
 
 
 def night() -> None:
-    """The end of the first night on which everything worked."""
+    """The night of 25 November 2025."""
     w, h = ostre.Ostry.picture_size(250, 400)
     film = clip("night.mp4", w, h, 9.2, 4.8, 10, cy=0.55, sharpen=0.4)
     base = ostre.Ostry(266, 416)
