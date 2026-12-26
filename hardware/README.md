@@ -85,8 +85,11 @@ a qualified person, protective earth, covers over the terminals and a residual c
   are on the input terminals of both supplies too. The plug is pulled before anybody works on the board.
 - On all photos here, also on the one with the labels, the screw terminals of the supplies can be touched from the front. I
   have no photo with a cover.
-- Both supplies have metal cases, which must be connected to protective earth. The photos do not show whether they are. In the
-  drawing the earth is dashed for this reason.
+- Both supplies have metal cases, which must be connected to protective earth. The photo of 24 November shows the green and
+  yellow wire of the power cord joined to two black wires, and a black wire sits on the terminal next to N of each supply. On
+  the 5 V supply this terminal is marked as earth. The whole way of the wires is not visible and I have no measurement of the
+  earth connection. Protective earth should be green and yellow over its whole length. In the drawing it is dashed, because
+  the photos show only a part of it.
 - 12 V does not hurt, but 16.5 A into a short circuit can make a thin wire hot enough to burn. The 12 V circuit is switched off
   before a wire is moved.
 - The case of the module is removed. Metal parts and wet hands stay away from the board.

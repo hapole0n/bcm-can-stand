@@ -1,6 +1,6 @@
 # Photos without a known date
 
-They were taken in autumn 2025, put into git in December 2026.
+The files have no date. They were put into git in December 2026.
 
 | Photo | What it shows |
 |---|---|

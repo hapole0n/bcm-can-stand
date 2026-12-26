@@ -38,7 +38,7 @@ class Drawing:
         self.wire(points, "#ffffff", 3)
 
     def earth(self, points) -> None:
-        """Protective earth, green and yellow and dashed, because no photo shows it."""
+        """Protective earth, green and yellow and dashed, because the photos show only a part of it."""
         self.wire(points, "#f2d024", 6)
         path = " ".join(f"{x},{y}" for x, y in points)
         self.parts.append(
@@ -116,8 +116,8 @@ def draw() -> None:
     d.earth(earth)
     d.earth([(290, 318), (290, 640), (235, 640), (235, 690)])
     d.text(306, 186, "protective earth of both", 15)
-    d.text(306, 206, "metal cases: must be there,", 15)
-    d.text(306, 226, "not visible on the photos", 15)
+    d.text(306, 206, "metal cases: only partly", 15)
+    d.text(306, 226, "on the photos, not measured", 15)
     d.box(50, 330, 210, 92, "G1 supply 12 V", "16.5 A, 198 W", "230 V in, 12 V DC out")
     d.box(50, 690, 210, 92, "G2 supply 5 V", "7 A, 35 W", "230 V in, 5 V DC out")
 
