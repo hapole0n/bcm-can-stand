@@ -1,0 +1,112 @@
+{
+  "graticule": {"divisions_wide": 15.4, "divisions_high": 7.4, "note": "The frame drawn on the screen of the Hantek DSO2D15. Corners are pixels of the photo in the order top left, top right, bottom right, bottom left."},
+  "shots": {
+    "whole-frame": {
+      "photo": "docs/photos/scope-whole-frame.webp",
+      "corners": [[104.25, 712.0], [581.75, 739.25], [568.0, 950.75], [93.0, 923.25]],
+      "us_per_div": 500,
+      "volts_per_div": null,
+      "trigger": [7.6, 7.8],
+      "corners_from": "clicked by eye",
+      "screen": "500us, 500.00KSa/s, 4Kpt, -20us, T 0.000V, 1DC (volts per division not legible), 2DC 2V"
+    },
+    "both-buses": {
+      "photo": "docs/photos/scope-both-buses.webp",
+      "corners": [[304.64, 216.43], [826.07, 654.64], [675.36, 841.43], [244.29, 448.57]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "clicked by eye",
+      "screen": "200us, 1.25MSa/s, 4Kpt, -20us, T 0.000V, 1DC 2V, 2DC 2V"
+    },
+    "high-speed-burst": {
+      "photo": "docs/photos/scope-high-speed-burst.webp",
+      "corners": [[236.67, 320.0], [703.33, 623.33], [595.67, 816.67], [202.33, 523.33]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "clicked by eye",
+      "screen": "200us, 1.25MSa/s, 4Kpt, -20us, T 0.000V, 1DC 2V, 2DC 2V"
+    },
+    "monitor": {
+      "photo": "docs/photos/monitor-and-oscilloscope.webp",
+      "corners": [[232.0, 917.0], [608.3, 1197.3], [560.3, 1303.3], [218.0, 1032.0]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "clicked by eye"
+    },
+    "lamps-lit": {
+      "photo": "docs/diary/2025-11-25_01-29_lamps-lit.webp",
+      "corners": [[350.4, 1150.4], [562.4, 1280.6], [539.6, 1383.8], [332.7, 1249.0]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "the front of the scope matched to the photo high-speed-burst",
+      "screen": "200us, 1.25MSa/s, 4Kpt, -20us, 1DC 2V, 2DC 2V"
+    },
+    "position-lamps": {
+      "photo": "docs/diary/2025-11-25_01-33_position-lamps.webp",
+      "corners": [[335.7, 1085.8], [524.1, 1185.1], [508.7, 1273.9], [324.0, 1170.2]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "the front of the scope matched to the photo high-speed-burst"
+    },
+    "clip-003": {
+      "photo": "docs/photos/clip/scope-003.webp",
+      "corners": [[107.9, 147.8], [321.4, 286.6], [272.2, 374.7], [92.3, 240.6]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "the front of the scope matched to the photo high-speed-burst",
+      "screen": "clip of 25.11.2025, 0.07 s"
+    },
+    "clip-006": {
+      "photo": "docs/photos/clip/scope-006.webp",
+      "corners": [[108.3, 148.7], [322.5, 287.5], [273.3, 375.7], [92.9, 241.5]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "the front of the scope matched to the photo high-speed-burst",
+      "screen": "clip of 25.11.2025, 0.17 s"
+    },
+    "clip-024": {
+      "photo": "docs/photos/clip/scope-024.webp",
+      "corners": [[96.3, 147.7], [316.5, 286.6], [268.4, 377.7], [83.2, 243.0]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "the front of the scope matched to the photo high-speed-burst",
+      "screen": "clip of 25.11.2025, 0.77 s"
+    },
+    "clip-036": {
+      "photo": "docs/photos/clip/scope-036.webp",
+      "corners": [[74.6, 187.2], [289.4, 323.5], [247.1, 410.7], [64.0, 277.5]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "the front of the scope matched to the photo high-speed-burst",
+      "screen": "clip of 25.11.2025, 1.17 s"
+    },
+    "clip-039": {
+      "photo": "docs/photos/clip/scope-039.webp",
+      "corners": [[65.2, 206.1], [276.2, 341.0], [236.7, 425.6], [55.4, 293.8]],
+      "us_per_div": 200,
+      "volts_per_div": 2,
+      "burst": [7.78, 8.95],
+      "trigger": [7.62, 7.84],
+      "corners_from": "the front of the scope matched to the photo high-speed-burst",
+      "screen": "clip of 25.11.2025, 1.27 s"
+    }
+  }
+}
