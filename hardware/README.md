@@ -83,9 +83,9 @@ a qualified person, protective earth, covers over the terminals and a residual c
 
 - 230 V are always on the cable and on the input terminals of the main switch, also when it is off. When it is on, they
   are on the input terminals of both supplies too. The plug is pulled before anybody works on the board.
-- On all photos here, also on the one with the labels, the screw terminals of the supplies can be touched from the front. I
-  have no photo with a cover.
-- Both supplies have metal cases, which must be connected to protective earth. The photo of 24 November shows the green and
+- The 230 V terminals of the stand are covered. The photos here are older: on all of them, also on the one with the labels, the
+  screw terminals of the supplies can still be touched from the front.
+- Both supplies have metal cases, which must be connected to protective earth. The stand is earthed. The photo of 24 November shows the green and
   yellow wire of the power cord joined to two black wires, and a black wire sits on the terminal next to N of each supply. On
   the 5 V supply this terminal is marked as earth. The whole way of the wires is not visible and I have no measurement of the
   earth connection. Protective earth should be green and yellow over its whole length. In the drawing it is dashed, because
