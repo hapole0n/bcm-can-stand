@@ -111,7 +111,7 @@ The limit is close: with corners that are wrong by 2 pixels 65 % of the attempts
 |---|---|
 | The plan of March 2025 needed an engine control unit, instrument cluster, immobiliser and key from one car | One body control module instead. It has visible outputs and two buses. The [plan and the result](docs/plan.md) side by side |
 | Without the car the module stays asleep. Waking it up on a desk was one of the three hardest parts | Since 25 November 2025, 01:29, it lights the lamps on the board, [photo](docs/diary/2025-11-25_01-29_lamps-lit.webp). How it is woken up is a part of the program |
-| The frames were hard to understand, their meaning is not printed anywhere on the module | Both buses run live over the touch screen. For this page I compared the frames with public lists of other GM cars: eleven of the fourteen identifiers have a name there, three lengths are different |
+| The frames were hard to understand, their meaning is not printed anywhere on the module | The touch screen shows both buses live. For this page I compared the frames with public lists of other GM cars: eleven of the fourteen identifiers have a name there, three lengths are different |
 | Wiring with two supplies: many wires behind one board | Lever connectors in October, bundled and taped on 30 November, see the [diary](docs/diary/README.md) |
 | The decoder built into the oscilloscope showed only `00` and `0000` on my photo | The program above reads the same photo |
 | On a photo with 2 pixels per bit the blurred edges reach into the next bit | A search over whole rows of bits, and the checksum decides |
@@ -135,7 +135,7 @@ gmlan log virtual.log            # count the frames of a candump log
 
 ![Simulation of the panel: lamps, rocker switches, frames of both buses](docs/assets/panel.gif)
 
-`gmlan sim` is a simulation that I made for this page, it is not the program of the stand. Lamps and switches follow the real ones,
+`gmlan sim` is a simulation written for this page, it is not the program of the stand. Lamps and switches follow the real ones,
 the blinking has the measured frequency. The identifiers are those from the photos. How often the frames are sent is my choice, and
 the bytes of the five frames of which only the beginning was seen are set to zero. The counter in `1F3` was seen in one step, the
 other steps are a guess.
